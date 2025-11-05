@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Pessoas</title>
+</head>
+<body>
+    <h1>Lista de Pessoas</h1>
+    <hr>
+
+    {{#each pessoas}}
+    <div>
+        <a href="/pessoas/{{this.id}}">{{this.nome}}</a> 
+        
+        | <a href="/pessoas/{{this.id}}/editar">Editar</a>
+
+        <form action="/pessoas/{{this.id}}/excluir" method="POST" style="display: inline;">
+            <button type="submit" onclick="return confirm('Confirma exclusão?')">Excluir</button>
+        </form>
+    </div>
+    <hr>
+    {{/each}}
+
+    <a href="/">Voltar</a>
+</body>
+</html>

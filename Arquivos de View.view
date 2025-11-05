@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+</head>
+<body>
+    <h1>Bem-vindo ao CRUD de Pessoas</h1>
+    <hr>
+    <div>
+        <a href="/pessoas">Listar Pessoas</a> 
+        <br>
+        <a href="/pessoas/nova">Nova Pessoa</a>
+    </div>
+</body>
+</html>
